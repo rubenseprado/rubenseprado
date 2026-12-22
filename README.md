@@ -1,16 +1,25 @@
-## Hi there 👋
+# Rubens Prado
 
-<!--
-**rubenseprado/rubenseprado** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor mobile com experiência em aplicativos Flutter e Android, arquitetura offline-first, integração com APIs, testes automatizados e CI.
 
-Here are some ideas to get you started:
+Aberto a oportunidades de desenvolvimento mobile júnior/pleno — remoto, híbrido ou presencial em São Paulo e Boituva (PJ, CLT ou temporário).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack principal
+
+- **Mobile:** Flutter, Dart, Kotlin, Kotlin Multiplatform, Android, Jetpack Compose
+- **Arquitetura e estado:** BLoC, MVVM, Clean Architecture, offline-first
+- **Dados e rede:** Drift/SQLite, SQLDelight, Dio, Ktor, APIs REST, sincronização
+- **Qualidade:** testes unitários, de widget e integração, GitHub Actions
+- **Apoio full-stack:** FastAPI, PostgreSQL, JavaScript e TypeScript
+
+## Projeto público em destaque
+
+- [App de tarefas offline em Kotlin Multiplatform](https://github.com/RubensPrado/desafio_mobile_winover) — Compose Multiplatform, SQLDelight, Koin, MVVM/Clean Architecture e testes.
+
+## Trabalho recente
+
+Meus projetos mais recentes de produto — incluindo um aplicativo Flutter offline-first com backend FastAPI/PostgreSQL — estão em repositórios privados por envolverem sistemas e dados de clientes. Posso apresentar a arquitetura, decisões técnicas e resultados em conversa com recrutadores e times técnicos.
+
+## Contato
+
+- LinkedIn: https://www.linkedin.com/in/rubenspsilva
